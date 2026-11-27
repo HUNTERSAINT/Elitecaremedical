@@ -345,3 +345,82 @@ section.py-20 .text-xs.font-bold.tracking-widest { color: hsl(var(--accent)); }
   box-shadow: 0 8px 22px rgba(8,103,124,.16);
 }
 .ec-admin-empty button:hover { transform: translateY(-1px); filter: brightness(1.05); }
+
+
+/* Elite Care Medical — bright image-led hero finish */
+.ec-hero {
+  background: #f4fafb !important;
+  min-height: 660px !important;
+}
+.ec-hero > div:first-child img {
+  opacity: 1 !important;
+  object-position: center right !important;
+  filter: saturate(.94) contrast(1.02) !important;
+}
+.ec-hero > div:first-child > div {
+  background: linear-gradient(90deg, rgba(246,251,252,.99) 0%, rgba(246,251,252,.96) 27%, rgba(246,251,252,.84) 43%, rgba(246,251,252,.34) 64%, rgba(8,55,72,.04) 100%) !important;
+}
+.ec-hero-copy h1 {
+  color: #07384a !important;
+  text-shadow: none !important;
+}
+.ec-hero-copy > p {
+  color: rgba(7,45,63,.76) !important;
+}
+.ec-hero-copy > div:first-child {
+  color: #087f83 !important;
+  background: rgba(255,255,255,.82) !important;
+  border-color: rgba(8,127,131,.16) !important;
+  box-shadow: 0 8px 28px rgba(7,56,74,.06) !important;
+}
+.ec-hero-copy > div:first-child span:first-child {
+  background: #13b8a5 !important;
+}
+.ec-hero-copy a:first-of-type {
+  background: #0b8f91 !important;
+  color: #fff !important;
+  box-shadow: 0 12px 28px rgba(11,143,145,.22) !important;
+}
+.ec-hero-copy a:first-of-type:hover {
+  background: #087a80 !important;
+}
+.ec-hero-copy a:last-of-type {
+  background: rgba(255,255,255,.84) !important;
+  color: #0b4858 !important;
+  border-color: rgba(8,72,88,.16) !important;
+  box-shadow: 0 8px 24px rgba(7,56,74,.06) !important;
+}
+.ec-hero-stats {
+  background: rgba(255,255,255,.82) !important;
+  border-top-color: rgba(8,72,88,.10) !important;
+  backdrop-filter: blur(18px) !important;
+}
+.ec-hero-stats,
+.ec-hero-stats > div {
+  color: #0b4858 !important;
+}
+.ec-hero-stats > div > div:last-child {
+  color: rgba(11,72,88,.65) !important;
+}
+.ec-category-card {
+  background: #e7f2f5 !important;
+  border: 1px solid rgba(9,83,104,.08);
+}
+.ec-category-card img {
+  filter: saturate(.96) contrast(1.02) !important;
+}
+@media (max-width: 640px) {
+  .ec-hero {
+    min-height: 700px !important;
+    background: #f4fafb !important;
+  }
+  .ec-hero > div:first-child img {
+    object-position: 65% center !important;
+  }
+  .ec-hero > div:first-child > div {
+    background: linear-gradient(180deg, rgba(246,251,252,.92) 0%, rgba(246,251,252,.88) 46%, rgba(246,251,252,.60) 72%, rgba(246,251,252,.22) 100%) !important;
+  }
+  .ec-hero-stats {
+    background: rgba(255,255,255,.90) !important;
+  }
+}
