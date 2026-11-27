@@ -428,8 +428,28 @@ export default function AdminProducts() {
                 )}
               </>
             ) : (
-              <div className="p-10 text-center text-muted-foreground">
-                <p className="text-sm">No products found</p>
+              <div className="ec-admin-empty p-8 sm:p-12 text-center">
+                <div className="ec-admin-empty-icon mx-auto mb-4">
+                  <Plus size={22} />
+                </div>
+                <h3 className="text-lg font-bold text-foreground mb-2">
+                  {search ? 'No products match this search' : 'Start with your real catalogue'}
+                </h3>
+                <p className="text-sm text-muted-foreground max-w-sm mx-auto leading-relaxed mb-5">
+                  {search
+                    ? 'Try a different product name or clear your search.'
+                    : 'Add verified products with accurate names, images, prices and availability. Nothing is pre-filled with demo inventory.'}
+                </p>
+                {!search && (
+                  <button
+                    onClick={() => setAddingProduct(true)}
+                    className="inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold"
+                    data-testid="button-add-first-product"
+                  >
+                    <Plus size={16} />
+                    Add your first product
+                  </button>
+                )}
               </div>
             )}
           </div>
