@@ -80,7 +80,7 @@ export default function Shop() {
       <Navbar />
 
       {/* Page header */}
-      <div className="bg-primary text-primary-foreground py-10">
+      <div className="ec-shop-heading bg-primary text-primary-foreground py-10">
         <div className="max-w-7xl mx-auto px-4">
           <h1 className="text-3xl font-serif font-bold mb-2">Shop All Products</h1>
           <p className="text-primary-foreground/70 text-sm">
