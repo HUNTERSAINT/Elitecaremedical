@@ -80,7 +80,7 @@ export default function Home() {
       <Navbar />
 
       {/* Hero */}
-      <section className="relative min-h-[580px] lg:min-h-[680px] flex items-center overflow-hidden">
+      <section className="ec-hero relative min-h-[580px] lg:min-h-[680px] flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img
             src={heroBanner}
@@ -95,14 +95,14 @@ export default function Home() {
             initial={{ opacity: 0, y: 60 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: 'easeOut' }}
-            className="max-w-xl"
+            className="ec-hero-copy max-w-xl"
           >
             <div className="inline-flex items-center gap-2 bg-accent/20 border border-accent/30 text-accent-foreground rounded-full px-4 py-1.5 text-xs font-semibold mb-6 backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-accent badge-pulse" />
               Medical equipment · Lagos, Nigeria
             </div>
 
-            <h1 className="text-4xl lg:text-5xl xl:text-6xl font-serif font-bold text-white leading-tight mb-6">
+            <h1 className="ec-hero-title text-4xl lg:text-5xl xl:text-6xl font-serif font-bold text-white leading-tight mb-6">
               Medical equipment for the people who care
             </h1>
 
@@ -138,7 +138,7 @@ export default function Home() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.4 }}
-          className="absolute bottom-0 left-0 right-0 bg-white/10 backdrop-blur-sm border-t border-white/20"
+          className="ec-hero-stats absolute bottom-0 left-0 right-0 bg-white/10 backdrop-blur-sm border-t border-white/20"
         >
           <div className="max-w-7xl mx-auto px-4 py-4 grid grid-cols-3 lg:grid-cols-3 gap-6 text-center text-white">
             {[
