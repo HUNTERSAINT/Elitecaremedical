@@ -4,7 +4,7 @@ import logoPath from '@assets/logo.png';
 
 export default function Footer() {
   return (
-    <footer className="bg-primary text-primary-foreground">
+    <footer className="ec-footer bg-primary text-primary-foreground">
       <div className="max-w-7xl mx-auto px-4 py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
@@ -17,7 +17,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-sm text-primary-foreground/70 leading-relaxed">
-              Nigeria's trusted supplier of professional medical equipment for hospitals, clinics, laboratories, and healthcare professionals.
+              Medical equipment and supplies for hospitals, clinics, laboratories, and healthcare professionals.
             </p>
           </div>
 
@@ -69,11 +69,11 @@ export default function Footer() {
             <h4 className="font-semibold text-sm tracking-wider uppercase mb-4 text-primary-foreground/80">Our Promise</h4>
             <ul className="space-y-2">
               {[
-                'NAFDAC Registered Supplier',
-                'Genuine Products Guaranteed',
-                'Fast Delivery Nationwide',
-                '24/7 WhatsApp Support',
-                'Bulk Order Discounts',
+                'Product details on request',
+                'Support with product enquiries',
+                'Procurement discussions',
+                'Direct WhatsApp contact',
+                'Bulk order enquiries',
               ].map(item => (
                 <li key={item} className="flex items-center gap-2 text-sm text-primary-foreground/70">
                   <span className="w-1.5 h-1.5 rounded-full bg-accent shrink-0" />
