@@ -252,7 +252,7 @@ export default function Home() {
                 >
                   <Link
                     href={`/shop?category=${cat.id}`}
-                    className="group relative rounded-2xl overflow-hidden aspect-[3/2] block"
+                    className="ec-category-card group relative rounded-2xl overflow-hidden aspect-[3/2] block"
                     data-testid={`link-category-${cat.id}`}
                   >
                     <img
@@ -275,7 +275,7 @@ export default function Home() {
                 <Link
                   key={name}
                   href="/shop"
-                  className="group relative rounded-2xl overflow-hidden aspect-[3/2] block"
+                  className="ec-category-card group relative rounded-2xl overflow-hidden aspect-[3/2] block"
                   data-testid={`link-category-static-${i}`}
                 >
                   <img
