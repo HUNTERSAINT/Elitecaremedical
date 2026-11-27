@@ -89,7 +89,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-primary/92 via-primary/75 to-primary/30" />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 py-24 lg:py-32 w-full">
+        <div className="ec-hero-inner relative max-w-7xl mx-auto px-4 py-24 lg:py-32 w-full">
           <motion.div
             initial={{ opacity: 0, y: 60 }}
             animate={{ opacity: 1, y: 0 }}
@@ -155,7 +155,7 @@ export default function Home() {
       </section>
 
       {/* Trust badges */}
-      <section className="bg-white border-b border-border py-16">
+      <section className="ec-trust-section bg-white border-b border-border py-16">
         <div className="max-w-7xl mx-auto px-4">
           <FadeInSection>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -182,7 +182,7 @@ export default function Home() {
       </section>
 
       {/* Featured Products */}
-      <section className="py-20 bg-background">
+      <section className="ec-featured-section py-20 bg-background">
         <div className="max-w-7xl mx-auto px-4">
           <FadeInSection>
             <div className="flex items-end justify-between mb-10">
@@ -226,7 +226,7 @@ export default function Home() {
       </section>
 
       {/* Categories */}
-      <section className="py-20 bg-secondary/40">
+      <section className="ec-categories-section py-20 bg-secondary/40">
         <div className="max-w-7xl mx-auto px-4">
           <FadeInSection>
             <div className="text-center mb-12">
@@ -295,7 +295,7 @@ export default function Home() {
       </section>
 
       {/* Contact CTA */}
-      <section className="py-20 bg-primary">
+      <section className="ec-cta-section py-20 bg-primary">
         <FadeInSection>
           <div className="max-w-3xl mx-auto px-4 text-center">
             <div className="text-xs font-bold tracking-widest uppercase text-accent mb-3">Get in Touch</div>
@@ -303,7 +303,7 @@ export default function Home() {
               Need Bulk Orders or Custom Procurement?
             </h2>
             <p className="text-primary-foreground/70 mb-8 text-lg">
-              We handle large-scale supply for hospitals, government institutions, and NGOs across Nigeria. Contact us for special pricing.
+              Tell us what your hospital, clinic or care team needs. We can discuss product availability, quantities and procurement enquiries.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
