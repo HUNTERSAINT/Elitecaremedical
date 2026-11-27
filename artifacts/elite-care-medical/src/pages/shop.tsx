@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useLocation } from 'wouter';
 import { motion } from 'framer-motion';
-import { Search, SlidersHorizontal, X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Search, SlidersHorizontal, X, ChevronLeft, ChevronRight, MessageCircle, ArrowRight } from 'lucide-react';
 import { useListProducts, useListCategories } from '@workspace/api-client-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -214,14 +214,43 @@ export default function Shop() {
                   )}
                 </>
               ) : (
-                <div className="text-center py-20">
-                  <div className="w-16 h-16 rounded-full bg-muted flex items-center justify-center mx-auto mb-4">
-                    <Search size={24} className="text-muted-foreground" />
+                <div className="ec-empty-catalog text-center py-16 sm:py-20 px-5">
+                  <div className="ec-empty-catalog-art mx-auto mb-6">
+                    <div className="ec-empty-catalog-ring ec-empty-catalog-ring-one" />
+                    <div className="ec-empty-catalog-ring ec-empty-catalog-ring-two" />
+                    <div className="ec-empty-catalog-icon">
+                      <Search size={26} strokeWidth={1.6} />
+                    </div>
                   </div>
-                  <h3 className="font-semibold text-foreground mb-2">No products found</h3>
-                  <p className="text-sm text-muted-foreground">
-                    {search ? `No results for "${search}". Try a different search.` : 'No products in this category yet.'}
+                  <div className="text-xs font-bold tracking-[.18em] uppercase text-accent mb-3">
+                    {search ? 'Search catalogue' : 'Elite Care Medical'}
+                  </div>
+                  <h3 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground mb-3">
+                    {search ? 'No matching products' : 'Our catalogue is being refreshed'}
+                  </h3>
+                  <p className="ec-empty-catalog-description text-sm sm:text-base text-muted-foreground max-w-md mx-auto leading-relaxed mb-7">
+                    {search
+                      ? `We couldn't find "${search}". Try another name or contact us and we'll help you find the right equipment.`
+                      : 'We are updating the online catalogue with current product details. Contact our team for availability, specifications and pricing.'}
                   </p>
+                  <div className="flex flex-col sm:flex-row justify-center gap-3">
+                    <a
+                      href="https://wa.me/2347065599931?text=Hello%20Elite%20Care%20Medical%2C%20please%20help%20me%20with%20medical%20equipment%20availability%20and%20pricing."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="ec-empty-catalog-primary inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-semibold text-sm"
+                    >
+                      <MessageCircle size={17} />
+                      Ask about products
+                      <ArrowRight size={15} />
+                    </a>
+                    <button
+                      onClick={() => { setSearch(''); setDebouncedSearch(''); setSelectedCategory(undefined); setPage(1); }}
+                      className="ec-empty-catalog-secondary inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-semibold text-sm"
+                    >
+                      Browse all categories
+                    </button>
+                  </div>
                 </div>
               )}
             </div>
