@@ -36,23 +36,23 @@ function getCategoryImage(slug: string): string {
 const trustBadges = [
   {
     icon: ShieldCheck,
-    title: 'NAFDAC Licensed',
-    desc: 'All products are certified and approved by Nigerian regulatory bodies.',
+    title: 'Product information',
+    desc: 'Ask us for specifications, availability and details for each item.',
   },
   {
     icon: Truck,
-    title: 'Fast Nationwide Delivery',
-    desc: 'Prompt delivery to hospitals and clinics across all 36 states.',
+    title: 'Procurement support',
+    desc: 'Discuss quantities, intended use and sourcing needs with our team.',
   },
   {
     icon: Award,
-    title: 'Quality Assured',
-    desc: 'Every product meets international medical equipment standards.',
+    title: 'Equipment for care teams',
+    desc: 'Browse options for clinical, diagnostic and patient-care settings.',
   },
   {
     icon: MessageCircle,
-    title: '24/7 WhatsApp Support',
-    desc: 'Dedicated support for orders, inquiries, and after-sales service.',
+    title: 'Direct contact',
+    desc: 'Reach out on WhatsApp to ask about products and place enquiries.',
   },
 ];
 
@@ -99,17 +99,15 @@ export default function Home() {
           >
             <div className="inline-flex items-center gap-2 bg-accent/20 border border-accent/30 text-accent-foreground rounded-full px-4 py-1.5 text-xs font-semibold mb-6 backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-accent badge-pulse" />
-              Trusted Medical Supplier in Lagos
+              Medical equipment · Lagos, Nigeria
             </div>
 
             <h1 className="text-4xl lg:text-5xl xl:text-6xl font-serif font-bold text-white leading-tight mb-6">
-              Professional Medical Equipment for{' '}
-              <span className="text-accent" style={{ fontStyle: 'italic' }}>Every</span>{' '}
-              Healthcare Need
+              Medical equipment for the people who care
             </h1>
 
             <p className="text-primary-foreground/80 text-lg mb-8 leading-relaxed">
-              Supplying hospitals, clinics, labs, and healthcare professionals across Nigeria with certified medical equipment at competitive prices.
+              Explore medical equipment for hospitals, clinics, laboratories and care teams. Browse the catalogue or contact us for product details and bulk procurement enquiries.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -144,9 +142,9 @@ export default function Home() {
         >
           <div className="max-w-7xl mx-auto px-4 py-4 grid grid-cols-3 lg:grid-cols-3 gap-6 text-center text-white">
             {[
-              { val: '500+', label: 'Products Available' },
-              { val: '1,200+', label: 'Satisfied Clients' },
-              { val: '36', label: 'States Served' },
+              { val: 'Clinical', label: 'Equipment & supplies' },
+              { val: 'Bulk', label: 'Procurement enquiries' },
+              { val: 'Direct', label: 'WhatsApp support' },
             ].map(s => (
               <div key={s.label}>
                 <div className="text-xl lg:text-2xl font-bold font-serif">{s.val}</div>
