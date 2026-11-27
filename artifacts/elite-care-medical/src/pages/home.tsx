@@ -82,7 +82,7 @@ export default function Home() {
       <section className="ec-hero relative min-h-[580px] lg:min-h-[680px] flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://d2ol7oe51mr4n9.cloudfront.net/user_3Mh4bH0qszOHWNcZV35Y5rlCQoG/7318e2d0-a559-40f7-9644-f96847b67d6a.png"
+            src="/elite-medical-hero.svg"
             alt="Medical equipment and a healthcare professional in a modern hospital room"
             className="w-full h-full object-cover"
           />
