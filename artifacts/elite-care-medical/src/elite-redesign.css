@@ -148,3 +148,21 @@ section.py-20 .text-xs.font-bold.tracking-widest { color: hsl(var(--accent)); }
   .ec-shop-heading { padding-block: 2.25rem !important; }
   .ec-shop-heading h1 { font-size: 2rem !important; line-height: 1.1 !important; }
 }
+
+.ec-category-card { isolation: isolate; background: #dceaf0; box-shadow: 0 10px 30px rgba(8,37,58,.08); }
+.ec-category-card img { filter: saturate(.88) contrast(1.03); }
+.ec-category-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: inherit;
+  pointer-events: none;
+}
+.ec-category-card h3 { letter-spacing: -.02em; text-shadow: 0 2px 12px rgba(0,0,0,.22); }
+.ec-category-card > div:last-child { transition: opacity .25s ease; }
+.ec-category-card:hover > div:last-child { opacity: .98; }
+@media (max-width: 640px) {
+  .ec-category-card { border-radius: 1.1rem !important; }
+  .ec-category-card h3 { font-size: .82rem !important; }
+}
