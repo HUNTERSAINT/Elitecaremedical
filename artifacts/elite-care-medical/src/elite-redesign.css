@@ -1,0 +1,55 @@
+/* Elite Care Medical — refreshed visual system */
+:root {
+  --background: 210 30% 98%;
+  --foreground: 215 32% 16%;
+  --border: 213 22% 88%;
+  --input: 213 22% 88%;
+  --ring: 201 88% 44%;
+  --card: 0 0% 100%;
+  --card-foreground: 215 32% 16%;
+  --card-border: 213 22% 90%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 215 32% 16%;
+  --popover-border: 213 22% 90%;
+  --primary: 207 84% 34%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 204 34% 94%;
+  --secondary-foreground: 215 32% 20%;
+  --muted: 210 28% 95%;
+  --muted-foreground: 215 16% 48%;
+  --accent: 190 78% 36%;
+  --accent-foreground: 0 0% 100%;
+  --sidebar: 215 36% 16%;
+  --sidebar-foreground: 210 30% 92%;
+  --sidebar-primary: 190 78% 36%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 215 30% 23%;
+  --sidebar-accent-foreground: 210 30% 92%;
+  --radius: 1rem;
+}
+html { scroll-behavior: smooth; }
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: hsl(var(--accent) / .18); color: hsl(var(--foreground)); }
+a, button { -webkit-tap-highlight-color: transparent; }
+button, [role="button"] { transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease; }
+button:active, [role="button"]:active { transform: translateY(1px); }
+nav { box-shadow: 0 8px 28px hsl(215 32% 16% / .045) !important; }
+main, section { scroll-margin-top: 5rem; }
+.bg-primary { background-color: hsl(var(--primary)) !important; }
+.text-primary { color: hsl(var(--primary)) !important; }
+.bg-accent { background-color: hsl(var(--accent)) !important; }
+.text-accent { color: hsl(var(--accent)) !important; }
+.border-border { border-color: hsl(var(--border)) !important; }
+.rounded-xl { border-radius: 1rem !important; }
+.rounded-2xl { border-radius: 1.35rem !important; }
+.shadow-sm { box-shadow: 0 8px 26px hsl(215 32% 16% / .045) !important; }
+.shadow-lg { box-shadow: 0 18px 48px hsl(215 32% 16% / .11) !important; }
+.group:hover .group-hover\\:scale-105 { transform: scale(1.035); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
