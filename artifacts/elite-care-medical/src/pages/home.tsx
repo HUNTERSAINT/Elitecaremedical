@@ -211,9 +211,25 @@ export default function Home() {
               ))}
             </div>
           ) : (
-            <div className="text-center py-16 text-muted-foreground">
-              <Package size={40} className="mx-auto mb-3 opacity-30" />
-              <p>Products coming soon. Check back shortly.</p>
+            <div className="ec-featured-empty text-center py-14 sm:py-16 px-5 rounded-3xl">
+              <div className="ec-featured-empty-icon mx-auto mb-5">
+                <Package size={27} strokeWidth={1.6} />
+              </div>
+              <div className="text-xs font-bold tracking-[.18em] uppercase text-accent mb-3">Featured catalogue</div>
+              <h3 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground mb-3">We’re preparing our product catalogue</h3>
+              <p className="text-sm sm:text-base text-muted-foreground max-w-lg mx-auto leading-relaxed mb-7">
+                Product listings will appear here as they are added. In the meantime, our team can help with equipment enquiries, specifications and pricing.
+              </p>
+              <a
+                href="https://wa.me/2347065599931?text=Hello%20Elite%20Care%20Medical%2C%20I%20would%20like%20to%20enquire%20about%20medical%20equipment."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ec-featured-empty-cta inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-semibold text-sm"
+              >
+                <MessageCircle size={17} />
+                Enquire on WhatsApp
+                <ArrowRight size={15} />
+              </a>
             </div>
           )}
 
