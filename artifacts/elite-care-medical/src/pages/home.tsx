@@ -7,7 +7,6 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ProductCard from '@/components/ProductCard';
 import ProductSkeleton from '@/components/ProductSkeleton';
-import heroBanner from '@assets/hero-banner.jpg';
 import catLab from '@assets/cat-laboratory.jpg';
 import catSurgical from '@assets/cat-surgical.jpg';
 import catDiagnostic from '@assets/cat-diagnostic.jpg';
@@ -83,8 +82,8 @@ export default function Home() {
       <section className="ec-hero relative min-h-[580px] lg:min-h-[680px] flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src={heroBanner}
-            alt="Elite Care Medical"
+            src="https://d2ol7oe51mr4n9.cloudfront.net/user_3Mh4bH0qszOHWNcZV35Y5rlCQoG/7318e2d0-a559-40f7-9644-f96847b67d6a.png"
+            alt="Medical equipment and a healthcare professional in a modern hospital room"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-primary/92 via-primary/75 to-primary/30" />
