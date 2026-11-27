@@ -77,3 +77,15 @@ section.py-20 .text-xs.font-bold.tracking-widest { color: hsl(var(--accent)); }
   .ec-hero-stats > div > div:first-child { font-size: 1rem !important; }
   .ec-hero-stats > div > div:last-child { font-size: .62rem !important; line-height: 1.25 !important; }
 }
+
+/* Product browsing and conversion polish */
+.group.bg-card.rounded-xl { border-radius: 1.25rem !important; border-color: hsl(var(--border) / .72) !important; box-shadow: 0 4px 18px rgba(15,42,64,.035); transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; }
+.group.bg-card.rounded-xl:hover { transform: translateY(-5px); border-color: hsl(var(--accent) / .32) !important; box-shadow: 0 18px 44px rgba(15,42,64,.10) !important; }
+.group.bg-card.rounded-xl > a > div:first-child { background: linear-gradient(145deg,#f4f8fb,#eaf2f7) !important; }
+.group.bg-card.rounded-xl > a > div:last-child { padding: 1.1rem !important; }
+.group.bg-card.rounded-xl button { border-radius: 999px !important; min-height: 40px; padding-inline: 1rem !important; }
+.ec-hero-copy .inline-flex.items-center.gap-2 { border-radius: 999px !important; background: rgba(255,255,255,.12) !important; border-color: rgba(255,255,255,.25) !important; color: #eafaff !important; }
+@media (max-width: 640px) {
+  .group.bg-card.rounded-xl:hover { transform: none; }
+  .group.bg-card.rounded-xl > a > div:last-child { padding: .85rem !important; }
+}
