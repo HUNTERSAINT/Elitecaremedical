@@ -251,3 +251,26 @@ section.py-20 .text-xs.font-bold.tracking-widest { color: hsl(var(--accent)); }
 @media (prefers-reduced-motion: reduce) {
   .ec-trust-section .grid > div, .ec-category-card img { transition: none !important; }
 }
+
+/* Consistent interaction states and product tile details */
+:where(a,button,input,select,textarea,[role="button"]):focus-visible {
+  outline: 3px solid rgba(16,185,164,.72) !important;
+  outline-offset: 3px !important;
+}
+.group.bg-card.rounded-xl > a > div:first-child img { mix-blend-mode: multiply; }
+.group.bg-card.rounded-xl > a > div:first-child { position: relative; }
+.group.bg-card.rounded-xl > a > div:first-child::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,rgba(255,255,255,0) 68%,rgba(7,40,60,.035) 100%);
+  pointer-events: none;
+}
+.group.bg-card.rounded-xl h3 { font-weight: 700 !important; letter-spacing: -.018em; }
+.group.bg-card.rounded-xl .text-primary.text-base { letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
+.group.bg-card.rounded-xl button { background: #0b5067 !important; color: #fff !important; }
+.group.bg-card.rounded-xl button:hover { background: #087b83 !important; box-shadow: 0 8px 18px rgba(8,123,131,.18); }
+@media (max-width: 640px) {
+  .group.bg-card.rounded-xl button { padding-inline: .75rem !important; font-size: .7rem !important; }
+  .group.bg-card.rounded-xl h3 { font-size: .83rem !important; }
+}
