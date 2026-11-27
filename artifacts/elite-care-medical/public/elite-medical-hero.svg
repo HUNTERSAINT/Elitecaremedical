@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#effafb"/><stop offset=".55" stop-color="#d9f0f2"/><stop offset="1" stop-color="#b7e1e5"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".96"/><stop offset="1" stop-color="#e8f5f6" stop-opacity=".88"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#11b8ac"/><stop offset="1" stop-color="#087f86"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#0a5364" flood-opacity=".16"/></filter>
+ <pattern id="dots" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#0e929b" opacity=".16"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#dots)"/>
+<circle cx="1260" cy="160" r="290" fill="#fff" opacity=".36"/><circle cx="1450" cy="740" r="300" fill="#0b9da2" opacity=".08"/>
+<!-- clinical room panels -->
+<g opacity=".44"><rect x="920" y="70" width="190" height="560" rx="20" fill="#fff"/><rect x="1130" y="70" width="190" height="560" rx="20" fill="#fff"/><rect x="1340" y="70" width="190" height="560" rx="20" fill="#fff"/><path d="M940 210h150M1150 210h150M1360 210h150" stroke="#a8dce0" stroke-width="8"/></g>
+<!-- hospital bed -->
+<g transform="translate(760 480)" filter="url(#shadow)">
+ <rect x="0" y="130" width="630" height="42" rx="18" fill="#eaf4f5" stroke="#8bbbc3" stroke-width="8"/>
+ <rect x="30" y="30" width="500" height="150" rx="36" fill="#fff" stroke="#a6cdd2" stroke-width="10"/>
+ <path d="M55 60h180v120H55z" fill="#f7fcfc"/><path d="M255 60h245v120H255z" fill="#e3f2f4"/>
+ <rect x="-20" y="10" width="50" height="240" rx="18" fill="#d3e8eb" stroke="#7daeb7" stroke-width="8"/>
+ <rect x="520" y="10" width="50" height="240" rx="18" fill="#d3e8eb" stroke="#7daeb7" stroke-width="8"/>
+ <path d="M70 172v220M500 172v220" stroke="#6e9da6" stroke-width="18" stroke-linecap="round"/>
+ <circle cx="70" cy="405" r="28" fill="#fff" stroke="#6e9da6" stroke-width="12"/><circle cx="500" cy="405" r="28" fill="#fff" stroke="#6e9da6" stroke-width="12"/>
+ <rect x="90" y="76" width="160" height="80" rx="18" fill="#fff"/><rect x="275" y="76" width="190" height="80" rx="18" fill="#f7fcfc"/>
+</g>
+<!-- patient monitor -->
+<g transform="translate(1020 165)" filter="url(#shadow)">
+ <rect x="0" y="0" width="330" height="230" rx="28" fill="#fff" stroke="#8dbac2" stroke-width="10"/>
+ <rect x="24" y="24" width="282" height="154" rx="16" fill="#123b4c"/>
+ <path d="M38 105h34l18-36 23 70 25-43h38l20-20 20 32h80" fill="none" stroke="#48f2ca" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M38 140h48l15-16 18 24 25-8h162" fill="none" stroke="#42c9ef" stroke-width="5"/>
+ <g fill="#fff" font-family="Arial,sans-serif" font-weight="700"><text x="230" y="62" font-size="34" fill="#6cf5d1">98</text><text x="230" y="106" font-size="30" fill="#7be5f4">72</text><text x="230" y="150" font-size="25" fill="#ffce76">16</text></g>
+ <rect x="40" y="193" width="250" height="18" rx="9" fill="#dcebed"/><circle cx="28" cy="203" r="6" fill="#16a99d"/>
+ <path d="M160 230v160" stroke="#7aaab3" stroke-width="16"/><path d="M95 390h130" stroke="#7aaab3" stroke-width="16" stroke-linecap="round"/><circle cx="110" cy="410" r="18" fill="#fff" stroke="#7aaab3" stroke-width="9"/><circle cx="210" cy="410" r="18" fill="#fff" stroke="#7aaab3" stroke-width="9"/>
+</g>
+<!-- ultrasound -->
+<g transform="translate(1370 330)" filter="url(#shadow)">
+ <rect x="0" y="0" width="180" height="160" rx="24" fill="#fff" stroke="#9cc5cb" stroke-width="9"/>
+ <rect x="22" y="20" width="136" height="80" rx="12" fill="#174556"/>
+ <path d="M32 62q24-36 48 0t48 0" stroke="#56e5d3" stroke-width="5" fill="none"/><path d="M32 78q24-26 48 0t48 0" stroke="#5ac7e8" stroke-width="4" fill="none"/>
+ <g fill="#c4dfe3"><circle cx="45" cy="125" r="8"/><circle cx="72" cy="125" r="8"/><circle cx="99" cy="125" r="8"/><circle cx="126" cy="125" r="8"/></g>
+ <path d="M90 160v220" stroke="#7caab3" stroke-width="14"/><rect x="30" y="365" width="120" height="28" rx="14" fill="#d7eaed" stroke="#7caab3" stroke-width="7"/><circle cx="55" cy="410" r="17" fill="#fff" stroke="#7caab3" stroke-width="8"/><circle cx="125" cy="410" r="17" fill="#fff" stroke="#7caab3" stroke-width="8"/>
+</g>
+<!-- floating medical cross / heart line -->
+<g transform="translate(875 130)" opacity=".9"><rect x="0" y="0" width="96" height="96" rx="28" fill="url(#teal)"/><path d="M48 20v56M20 48h56" stroke="#fff" stroke-width="16" stroke-linecap="round"/></g>
+<path d="M860 780h80l28-60 36 120 44-82h95" stroke="#0eaaa6" stroke-width="10" fill="none" opacity=".55" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(90 700)"><rect width="330" height="100" rx="30" fill="#fff" opacity=".75"/><circle cx="55" cy="50" r="28" fill="#d9f5f1"/><path d="M55 30v40M35 50h40" stroke="#0c9696" stroke-width="9" stroke-linecap="round"/><text x="100" y="44" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#0b5967">Care, with confidence</text><text x="100" y="72" font-family="Arial,sans-serif" font-size="17" fill="#4b7b85">Reliable equipment for every setting</text></g>
+</svg>
