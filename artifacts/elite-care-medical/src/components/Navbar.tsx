@@ -21,7 +21,7 @@ export default function Navbar() {
   return (
     <>
       {/* Top bar */}
-      <div className="bg-primary text-primary-foreground py-1.5 px-4 text-xs">
+      <div className="ec-topbar bg-primary text-primary-foreground py-1.5 px-4 text-xs">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
           <div className="flex items-center gap-4">
             <a href="mailto:Nkingsley130@gmail.com" className="flex items-center gap-1.5 hover:opacity-80 transition-opacity" data-testid="link-email-topbar">
@@ -38,7 +38,7 @@ export default function Navbar() {
       </div>
 
       {/* Main nav */}
-      <nav className="bg-white/95 backdrop-blur-sm border-b border-border sticky top-0 z-50 shadow-sm">
+      <nav className="ec-main-nav bg-white/95 backdrop-blur-sm border-b border-border sticky top-0 z-50 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3" data-testid="link-logo">
