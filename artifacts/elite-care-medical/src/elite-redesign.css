@@ -115,7 +115,6 @@ section.py-20 .text-xs.font-bold.tracking-widest { color: hsl(var(--accent)); }
 .ec-footer h4 { color: rgba(255,255,255,.92) !important; letter-spacing: .12em !important; }
 .ec-footer a { transition: color .2s ease, opacity .2s ease; }
 .ec-footer li { line-height: 1.65; }
-.ec-footer .bg-\\[\\#25D366\\] { box-shadow: 0 8px 22px rgba(37,211,102,.22); }
 .ec-shop-heading {
   background: linear-gradient(120deg, #082b43 0%, #0c4960 72%, #087b83 100%) !important;
   position: relative;
@@ -165,4 +164,9 @@ section.py-20 .text-xs.font-bold.tracking-widest { color: hsl(var(--accent)); }
 @media (max-width: 640px) {
   .ec-category-card { border-radius: 1.1rem !important; }
   .ec-category-card h3 { font-size: .82rem !important; }
+}
+
+@media (max-width: 480px) {
+  .ec-topbar a:first-child { display: none !important; }
+  .ec-topbar > div > div { justify-content: center !important; }
 }
